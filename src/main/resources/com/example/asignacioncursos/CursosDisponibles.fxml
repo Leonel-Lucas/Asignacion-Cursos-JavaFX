@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="412.0" prefWidth="774.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.asignacioncursos.Disponibles">
+   <children>
+      <Label fx:id="lbl_title_cursosdisponibles" alignment="CENTER" layoutX="28.0" layoutY="14.0" prefHeight="21.0" prefWidth="444.0" style="-fx-font-size: 15; -fx-font-weight: Bold;" text="Cursos Disponibles" />
+      <ListView fx:id="lista_disponibles" layoutX="13.0" layoutY="80.0" prefHeight="261.0" prefWidth="750.0" />
+      <Button fx:id="btn_asignar" layoutX="670.0" layoutY="361.0" mnemonicParsing="false" onAction="#AgregarCurso" text="Asignar Curso" />
+      <ImageView fitWidth="70.0" layoutX="357.0" preserveRatio="true">
+         <image>
+            <Image url="@logo_cursos_disponibles.gif" />
+         </image>
+      </ImageView>
+      <Button fx:id="btn_regresar_disponibles" layoutX="13.0" layoutY="361.0" mnemonicParsing="false" onAction="#RegresarMenu" text="Regresar a Menu" />
+   </children>
+</AnchorPane>

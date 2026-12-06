@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.asignacioncursos.Detalle">
+   <children>
+      <Label fx:id="lbl_tittle_detalle_curso" alignment="CENTER" layoutX="22.0" layoutY="14.0" prefHeight="17.0" prefWidth="557.0" style="-fx-font-size: 18; -fx-font-weight: bold;" text="Detalle Curso" />
+      <ImageView fitWidth="70.0" layoutX="516.0" layoutY="6.0" preserveRatio="true">
+         <image>
+            <Image url="@logo_detalle_curso.gif" />
+         </image>
+      </ImageView>
+      <GridPane fx:id="grid_detalle" layoutX="89.0" layoutY="67.0" prefHeight="178.0" prefWidth="422.0" style="-fx-border-color: black;">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="226.0" minWidth="10.0" prefWidth="209.0" />
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="215.0" minWidth="10.0" prefWidth="213.0" />
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Label fx:id="lbl_curso" alignment="CENTER" prefHeight="192.0" prefWidth="209.0" style="-fx-font-size: 14; -fx-font-weight: Bold; -fx-border-color: black;" text="Curso" />
+            <Label fx:id="lbl_seccion" alignment="CENTER" prefHeight="64.0" prefWidth="209.0" style="-fx-font-size: 14; -fx-font-weight: Bold; -fx-border-color: black;" text="Seccion" GridPane.rowIndex="1" />
+            <Label fx:id="lbl_dia" alignment="CENTER" prefHeight="64.0" prefWidth="209.0" style="-fx-font-size: 14; -fx-font-weight: Bold; -fx-border-color: black;" text="Dia" GridPane.rowIndex="2" />
+            <Label fx:id="lbl_horario" alignment="CENTER" prefHeight="64.0" prefWidth="209.0" style="-fx-font-size: 14; -fx-font-weight: Bold; -fx-border-color: black;" text="Horario" GridPane.rowIndex="3" />
+            <Label fx:id="lbl_curso_val" alignment="CENTER" prefHeight="44.0" prefWidth="216.0" style="-fx-font-size: 14; -fx-font-weight: Bold; -fx-border-color: black;" GridPane.columnIndex="1" />
+            <Label fx:id="lbl_seccion_val" alignment="CENTER" prefHeight="44.0" prefWidth="214.0" style="-fx-font-size: 14; -fx-font-weight: Bold; -fx-border-color: black;" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label fx:id="lbl_dia_val" alignment="CENTER" prefHeight="44.0" prefWidth="221.0" style="-fx-font-size: 14; -fx-font-weight: Bold; -fx-border-color: black;" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Label fx:id="lbl_horario_val" alignment="CENTER" prefHeight="44.0" prefWidth="221.0" style="-fx-font-size: 14; -fx-font-weight: Bold; -fx-border-color: black;" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+         </children>
+      </GridPane>
+      <CheckBox fx:id="toggle_cambiar_horario" alignment="CENTER" layoutX="115.0" layoutY="265.0" mnemonicParsing="false" onAction="#ActivarCambio" prefHeight="25.0" prefWidth="186.0" text="¿Desea Cambiar el Horario?" />
+      <ComboBox fx:id="cmb_horarios" layoutX="304.0" layoutY="265.0" prefHeight="25.0" prefWidth="212.0" visible="false" />
+      <CheckBox fx:id="toggle_desasignar" alignment="CENTER" layoutX="115.0" layoutY="308.0" mnemonicParsing="false" onAction="#DesasignarCurso" prefHeight="25.0" prefWidth="186.0" text="¿Desea Desasignarse el Curso?" />
+      <Button fx:id="btn_regresa_cursos_asignados" alignment="CENTER" layoutX="28.0" layoutY="350.0" mnemonicParsing="false" onAction="#RegresarAsignados" prefHeight="27.0" prefWidth="140.0" style="-fx-background-color: Grey; -fx-border-color: Black; -fx-text-fill: white;" text="Regresar a mis Cursos" />
+      <Button fx:id="btn_confirmar" alignment="CENTER" layoutX="428.0" layoutY="350.0" mnemonicParsing="false" onAction="#GuardarCambios" prefHeight="25.0" prefWidth="134.0" style="-fx-background-color: Grey; -fx-border-color: Black; -fx-text-fill: white;" text="Guardar" />
+   </children>
+</AnchorPane>

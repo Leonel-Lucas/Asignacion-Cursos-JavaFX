@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="270.0" prefWidth="464.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.asignacioncursos.Menu">
+   <children>
+      <Label fx:id="lbl_titulo" alignment="CENTER" layoutY="20.0" prefHeight="36.0" prefWidth="441.0" style="-fx-font-size: 25; -fx-font-weight: Bold; -fx-text-fill: Black;" text="Asignacion de Cursos" />
+      <Label fx:id="lbl_cursos_disponibles" alignment="TOP_LEFT" layoutX="74.0" layoutY="107.0" prefHeight="17.0" prefWidth="242.0" style="-fx-font-size: 14;" text="1. Ver todos los cursos disponibles" />
+      <Label fx:id="lbl_cursos_asignados" alignment="TOP_LEFT" layoutX="74.0" layoutY="138.0" prefHeight="17.0" prefWidth="242.0" style="-fx-font-size: 14;" text="2. Ver mis cursos asignados" />
+      <Label fx:id="lbl_opcion" alignment="TOP_LEFT" layoutX="80.0" layoutY="184.0" prefHeight="20.0" prefWidth="151.0" style="-fx-font-size: 14;" text="Seleccione una Opcion: " />
+      <TextField fx:id="txt_opcion" alignment="TOP_LEFT" layoutX="237.0" layoutY="180.0" prefHeight="27.0" prefWidth="159.0" style="-fx-border-color: black;" />
+      <ImageView fitHeight="164.0" fitWidth="111.0" layoutX="354.0" layoutY="1.0" preserveRatio="true">
+         <image>
+            <Image url="@logo_escuela_animado.gif" />
+         </image>
+      </ImageView>
+      <Button fx:id="btn_ingresar" alignment="CENTER" layoutX="176.0" layoutY="227.0" mnemonicParsing="false" onAction="#IngresarAccion" prefHeight="29.0" prefWidth="111.0" style="-fx-background-color: grey; -fx-font-size: 13; -fx-border-color: Black; -fx-text-fill: white; -fx-border-radius: 15; -fx-background-radius: 15;" text="Ingresar" />
+   </children>
+</AnchorPane>
