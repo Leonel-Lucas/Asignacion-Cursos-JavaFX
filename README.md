@@ -20,10 +20,10 @@ Aplicación de escritorio desarrollada en **JavaFX** con base de datos **SQLite*
 
 ## Capturas de pantalla
 
-![Menú](capturas/menu.png)
-![Menú](capturas/Disponibles.png)
-![Menú](capturas/Asignados.png)
-![Menú](capturas/Detalle.png)
+![Menú](Capturas/Menu.png)
+![Cursos disponibles](Capturas/Disponibles.png)
+![Cursos asignados](Capturas/Asignados.png)
+![Detalle del curso](Capturas/Detalle.png)
 
 ## Cómo ejecutarlo
 
